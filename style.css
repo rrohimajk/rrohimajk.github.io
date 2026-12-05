@@ -1,19 +1,19 @@
 body {
   font-family: Arial, sans-serif;
-  background-color: #fdf2f8;
-  color: #333;
+  background-color: #e0f2fe;
+  color: #0c4a6e;
   margin: 0;
   padding: 20px;
   text-align: center;
 }
 
 h1 {
-  color: #db2777;
+  color: #0369a1;
   font-size: 36px;
 }
 
 h2 {
-  color: #be185d;
+  color: #075985;
   margin-top: 30px;
 }
 
@@ -33,10 +33,11 @@ li {
   width: 200px;
   border-radius: 10px;
   box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  color: #0c4a6e;
 }
 
 a {
-  color: #db2777;
+  color: #0284c7;
   text-decoration: none;
   font-weight: bold;
 }
@@ -49,14 +50,15 @@ img {
 input {
   padding: 10px;
   border-radius: 8px;
-  border: 1px solid #ccc;
+  border: 1px solid #7dd3fc;
 }
 
 button {
-  background-color: #db2777;
+  background-color: #0284c7;
   color: white;
   border: none;
   padding: 10px 20px;
   border-radius: 8px;
   cursor: pointer;
 }
+
